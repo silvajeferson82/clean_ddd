@@ -1,0 +1,28 @@
+{
+  "name": "clean_ddd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext ts --fix"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@rocketseat/eslint-config": "^2.2.2",
+    "@types/node": "^25.9.1",
+    "eslint": "^8.57.1",
+    "eslint-plugin-vitest-globals": "^1.6.1",
+    "typescript": "^6.0.3",
+    "vite-tsconfig-paths": "^6.1.1",
+    "vitest": "^4.1.6"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.20"
+  }
+}
